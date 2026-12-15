@@ -6,7 +6,7 @@ composer require vicam/pdf-fonts-cjk:^0.5.0
 
 This compatibility umbrella requires four free language packs: `fonts-ja`,
 `fonts-zh-hans`, `fonts-zh-hant` and `fonts-ko` (all prefixed `vicam/pdf-`).
-It contains no font binaries. PHP 8.3+ and Vicam PDF ^0.4.0 are required.
+It contains no font binaries. PHP 8.3+ and Vicam PDF ^0.4 or ^0.5 are required.
 Install just the needed language pack to reduce download and deployment size.
 
 The `Vicam\Pdf\FontsCjk\NotoCjk::formFallbacks()` API still provides JP, SC and KR
