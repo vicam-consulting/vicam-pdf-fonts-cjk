@@ -5,7 +5,7 @@
     "license": "proprietary",
     "require": {
         "php": "^8.3",
-        "vicam/pdf": "^0.4 || ^0.5",
+        "vicam/pdf": ">=0.4 <1.0",
         "vicam/pdf-fonts-ja": "^0.2.0",
         "vicam/pdf-fonts-zh-hans": "^0.2.0",
         "vicam/pdf-fonts-zh-hant": "^0.2.0",
